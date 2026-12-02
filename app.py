@@ -3,7 +3,7 @@ import pandas as pd
 import boto3
 
 st.set_page_config(page_title="IE 6600 Deployment Demo", layout="wide")
-st.title("Deployment Demo: Reading From S3 on Render")
+st.title("Deployment Demo for KaWon: Reading From S3 on Render")
 st.write(
     "This minimal app demonstrates the exact pattern Project 2 needs: read from S3, "
     "cache it, visualize it, and deploy it -- with credentials coming from environment "
